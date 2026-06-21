@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "card-master",
+	"version": "${version}",
+	"name": "Card Master",
+	"description": "A magic card mod that randomly draws cards and grants potion effects",
+	"authors": [
+		"Card Master Team"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/card-master/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.CardMaster"
+		],
+		"client": [
+			"com.example.client.CardMasterClient"
+		],
+		"fabric-datagen": [
+			"com.example.CardMasterDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

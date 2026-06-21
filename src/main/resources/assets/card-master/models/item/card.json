@@ -1,0 +1,63 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "card-master:item/back"
+  },
+  "display": {
+    "gui": {
+      "scale": [0.67, 0.83, 0.67]
+    },
+    "ground": {
+      "scale": [0.67, 0.83, 0.67]
+    },
+    "fixed": {
+      "scale": [0.67, 0.83, 0.67]
+    },
+    "thirdperson_righthand": {
+      "rotation": [0, 90, 0],
+      "translation": [0, 0.5, -1.5],
+      "scale": [0.34, 0.42, 0.34]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, -90, 0],
+      "translation": [0, 0.5, -1.5],
+      "scale": [0.34, 0.42, 0.34]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 25],
+      "translation": [0.75, 2.13, 0.75],
+      "scale": [0.45, 0.56, 0.45]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 90, -25],
+      "translation": [0.75, 2.13, 0.75],
+      "scale": [0.45, 0.56, 0.45]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "card-master:item/card_diamonds"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "card-master:item/card_hearts"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "card-master:item/card_plum_blossom"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "card-master:item/card_spades"
+    }
+  ]
+}
